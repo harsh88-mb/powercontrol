@@ -61,3 +61,6 @@ python -m PyInstaller --noconfirm --onefile --windowed --collect-all customtkint
 ## Project Status
 
 Version 1.0 — Initial development release.
+
+## Application Preview 
+![powerControl] (screenshot.png)
